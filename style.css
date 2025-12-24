@@ -1,0 +1,28 @@
+:root{
+  --accent:#8b0000;
+  --bg:#fff7f0;
+  --panel:#fff;
+}
+body{
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  margin:0;
+  padding:20px;
+  background:var(--bg);
+  color:#222;
+}
+header{padding:8px 0}
+header h1{margin:0;color:var(--accent)}
+.container{display:grid;grid-template-columns:1fr;gap:18px;max-width:980px;margin:14px auto}
+.panel{background:var(--panel);padding:14px;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,0.06)}
+h2{color:var(--accent);margin-top:0}
+select,input[type=number],button{font-size:15px;padding:8px;margin-top:8px}
+.measurements label{display:block;margin-top:10px}
+.buttons{display:flex;gap:10px;margin-top:12px}
+.buttons button{flex:1;background:var(--accent);color:#fff;border:none;border-radius:6px}
+.result{margin-top:12px;padding:10px;background:#f9f4f2;border-radius:6px}
+.design-list{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.design-card{flex:1 1 200px;border:1px solid #eee;padding:10px;border-radius:6px}
+.design-card button{margin-top:8px}
+.tutorial svg{width:100%;max-width:420px;height:auto;border:1px dashed #ddd;background:#fff}
+footer{max-width:980px;margin:18px auto;text-align:right}
+.small{font-size:12px;color:#666}

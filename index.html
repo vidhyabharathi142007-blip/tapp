@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8">
+  <title>Tamil Tailoring App - Tailoring Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>தையல் உதவியாளர்</h1>
+  <p>அறிமுகம்: தாங்கி உள்நாட்டு தமிழில் அளவுகள், துணி தேவையை காண்க, வடிவம் தேர்வு செய்து கட்டும் வழிமுறை பெறுக.</p>
+</header>
+
+<main class="container">
+  <section class="panel">
+    <h2>1. ஆடை தேர்வு செய்க</h2>
+    <select id="dressType" onchange="onDressChange()">
+      <option value="blouse">Blouse (பிளவுஸ்)</option>
+      <option value="shirt">Shirt (ஷர்ட்)</option>
+      <option value="kurti">Kurti (குர்தி)</option>
+      <option value="pants">Pants (பாண்ட்ஸ்)</option>
+    </select>
+
+    <div id="measurements" class="measurements">
+      <!-- dynamic measurement fields inserted here -->
+    </div>
+
+    <div class="buttons">
+      <button id="calcBtn">கணக்கிடு</button>
+      <button id="resetBtn">மீட்டமை</button>
+    </div>
+
+    <div id="fabricResult" class="result"></div>
+  </section>
+
+  <section class="panel">
+    <h2>2. வடிவங்கள் (Designs)</h2>
+    <div id="designList" class="design-list"></div>
+  </section>
+
+  <section class="panel">
+    <h2>3. கடைசிக் கட்டளைகள் (Tutorial)</h2>
+    <div id="tutorial" class="tutorial"></div>
+  </section>
+</main>
+
+<footer>
+  <button id="speakBtn">🔊 தமிழ் பேசு</button>
+  <p class="small">இது ஒரு தொடக்க நிலை உதவி கருவி — நுணுக்கமான முறைமைகளுக்கு பயிற்சியாளர் ஆலோசனை தேவை.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
